@@ -1,9 +1,5 @@
 <h2>Hey 😈, I'm Billy Shi</h2>
-<p>
-  <strong>Senior Frontend &amp; Full-Stack Engineer</strong> (Product · Agent · Web3) based in 👾 CyberSpace.<br />
-  Building Web3 products, developer tools, and AI-native apps.<br />
-  Core builder of <a href="https://web3.bio"><strong>Web3.bio</strong></a> · Previously at <a href="https://www.mask.io/"><strong>Mask Network</strong></a> &amp; <a href="https://next.id/"><strong>Next.ID</strong></a>.
-</p>
+<p>Web3 &amp; AI builder based in 👾 CyberSpace. Shipping open-source tools, archives, and experiments.</p>
 <p>
   <a href="https://x.com/billyshiFe888"><img src="https://img.shields.io/badge/X-@billyshiFe888-161b22?style=flat-square&amp;labelColor=0d1117&amp;logo=x" alt="X · @billyshiFe888" /></a>
   <a href="https://web3.bio"><img src="https://img.shields.io/badge/Web3.bio-ecosystem-161b22?style=flat-square&amp;labelColor=0d1117" alt="Web3.bio ecosystem" /></a>
@@ -13,12 +9,12 @@
 <img align="right" src="https://media4.giphy.com/media/l3q2K5jinAlChoCLS/giphy.gif?cid=ecf05e47jtt9uhb2cmtcd9eiqtzyonesnkuo9ans5vs7dsns&ep=v1_gifs_search&rid=giphy.gif&ct=g" />
 <h2>⚡️ A Few Quick Facts</h2>
 <ul>
-  <li>🔭 <strong>Web3.bio Ecosystem</strong> · <a href="https://web3.bio">web3.bio</a> · <a href="https://api.web3.bio">api.web3.bio</a> · <a href="https://github.com/web3bio">web3bio-profile-kit</a> · <a href="https://web3archive.wtf">web3archive.wtf</a></li>
-  <li>🛰️ <strong>Side Projects</strong> · <a href="https://chainne.ws">chainne.ws</a> · <a href="https://receipt.is">receipt.is</a></li>
-  <li>🧩 <strong>Previously</strong> · <a href="https://github.com/DimensionDev/Maskbook">Mask Network</a> &amp; <a href="https://next.id/">Next.ID</a></li>
-  <li>🤖 <strong>Exploring</strong> · Edge computing, AI agents &amp; tooling, WebAssembly, and Web3.</li>
-  <li>💬 <strong>Ping Me About</strong> · TypeScript, React / Next.js, Full-Stack, Web3, and AI agents.</li>
-  <li>👨‍💻 <strong>Code</strong> · Shipping open source &amp; experiments on <a href="https://github.com/BillySh1">GitHub</a>.</li>
+  <li>🔍 <a href="https://web3.bio"><strong>web3.bio</strong></a> — Decentralized Web3 identity search engine (<a href="https://api.web3.bio">API</a> · <a href="https://github.com/web3bio">SDK</a>)</li>
+  <li>🏛️ <a href="https://web3archive.wtf"><strong>web3archive.wtf</strong></a> — A patient Web3 archive</li>
+  <li>📰 <a href="https://chainne.ws"><strong>chainne.ws</strong></a> — ChainNews archive</li>
+  <li>🧾 <a href="https://receipt.is"><strong>receipt.is</strong></a> — Multi-chain transaction receipt viewer</li>
+  <li>🎭 <a href="https://www.mask.io/"><strong>Mask Network</strong></a> &amp; <a href="https://next.id/"><strong>Next.ID</strong></a> — Web3 social &amp; decentralized identity</li>
+  <li>💬 Ping me about <strong>TypeScript, React / Next.js, Web3 &amp; AI</strong> · More on <a href="https://github.com/BillySh1">GitHub</a></li>
 </ul>
 
 <h2>🚀 Tech Stack &amp; Skills</h2>
