@@ -9,7 +9,11 @@
 <img align="right" src="https://media4.giphy.com/media/l3q2K5jinAlChoCLS/giphy.gif?cid=ecf05e47jtt9uhb2cmtcd9eiqtzyonesnkuo9ans5vs7dsns&ep=v1_gifs_search&rid=giphy.gif&ct=g" />
 <h2>⚡️ A Few Quick Facts</h2>
 <ul>
-  <li>🔍 <a href="https://web3.bio"><strong>web3.bio</strong></a> — Decentralized Web3 identity search engine (<a href="https://api.web3.bio">API</a> · <a href="https://github.com/web3bio">SDK</a>)</li>
+  <li>🔍 <a href="https://web3.bio"><strong>web3.bio</strong></a> — Decentralized Web3 identity search engine</li>
+  <li>🔌 <a href="https://github.com/web3bio/web3bio-profile-api"><strong>web3bio-profile-api</strong></a> — Multi-chain Web3 profile &amp; domain resolver API (<a href="https://api.web3.bio">api.web3.bio</a>)</li>
+  <li>📦 <a href="https://github.com/web3bio/web3bio-profile-kit"><strong>web3bio-profile-kit</strong></a> — Lightweight React SDK for Web3 profiles</li>
+  <li>🤖 <a href="https://github.com/web3bio/agent-skills"><strong>agent-skills</strong></a> — AI agent skill for Web3 identity &amp; domain lookup</li>
+  <li>🕷️ <strong>web3bio-utils</strong> — Multi-source Web3 data crawling &amp; ingestion toolkit</li>
   <li>🏛️ <a href="https://web3archive.wtf"><strong>web3archive.wtf</strong></a> — A patient Web3 archive</li>
   <li>📰 <a href="https://chainne.ws"><strong>chainne.ws</strong></a> — ChainNews archive</li>
   <li>🧾 <a href="https://receipt.is"><strong>receipt.is</strong></a> — Multi-chain transaction receipt viewer</li>
